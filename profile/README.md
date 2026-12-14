@@ -1,6 +1,6 @@
 # sjw-space
 
-실제로 운영 중인 농장의 업무 시스템과, 그 시스템을 돌리는 농장 내 홈 클러스터를 만듭니다.
+실제로 운영 중인 농장의 업무 시스템과, 그 시스템을 돌리는 홈 클러스터를 만듭니다.
 
 - 목표는 완전 자동화가 아니라 **현장에서 꾸준히 쓸 수 있는 관리 시스템**입니다. 큰 버튼, 확인창, A5 출력처럼 현장의 기존 방식을 유지합니다.
 - 비식별화한 데이터로 [데모 사이트](https://green-house-demo.sjw-project.site/)를 공개합니다.
@@ -31,7 +31,7 @@
 flowchart LR
     users["현장 작업자·관리자<br/>PC · 태블릿"]
 
-    subgraph cluster["농장 내 k3s 클러스터 (미니 PC 2대)"]
+    subgraph cluster["홈 k3s 클러스터 (미니 PC 2대)"]
         ingress["Traefik"]
         subgraph app["green-house"]
             fe["Frontend<br/>Next.js"]
